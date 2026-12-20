@@ -1,0 +1,1 @@
+build	fail	11s	https://github.com/Assaaku/lab16-sqat/actions/runs/50624826114/job/156210331175	
